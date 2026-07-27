@@ -25,7 +25,7 @@ function App() {
       setProofData(proof);
 
       // 2. 生成された Proof（暗号データ）だけをバックエンドに送信
-      const response = await axios.post('http://localhost:8000/api/verify', {
+      const response = await axios.post('/api/verify', {
         proof: proof,
         publicSignals: publicSignals
       });
