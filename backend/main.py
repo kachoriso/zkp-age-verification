@@ -34,9 +34,9 @@ def verify_age(payload: ProofPayload):
         )
 
         if "OK" in result.stdout:
-            return {"status": "success", "message": "✅ 検証成功: あなたは20歳以上です。データは安全に証明されました！"}
+            return {"status": "success", "message": "検証成功: あなたは20歳以上です。データは安全に証明されました。"}
         else:
-            return {"status": "error", "message": "❌ 検証失敗: 不正な証明です。"}
+            return {"status": "error", "message": "検証失敗: 不正な証明です。"}
 
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
